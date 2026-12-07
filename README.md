@@ -1,4 +1,4 @@
-![Survival analysis of SEER breast cancer](seer-banner.png)
+![Survival analysis of SEER breast cancer](seer-banner.jpg)
 
 # Survival Analysis of SEER Breast Cancer
 
@@ -78,7 +78,7 @@ The full written report, with the descriptive tables, every figure and the compl
 - `SEER-Analysis.R`: the full analysis script, 805 lines.
 - `project-brief.pdf`: a one-page summary of the project.
 - `SEER-Report.pdf`: the full project report, 18 pages.
-- `seer-banner.png`: the banner above.
+- `seer-banner.jpg`: the banner above.
 
 ## Notes
 
