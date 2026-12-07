@@ -60,7 +60,7 @@ Survival is high overall and separates sharply by stage, grade and hormone recep
 - In the final stratified Cox model (C-index 0.709), compared with T1 tumors, T4 tumors carried 2.44 times the hazard of death (95% CI 1.70 to 3.49); Grade IV carried 4.56 times the hazard of Grade I (2.18 to 9.56); N3 carried 1.83 times the hazard of N1 (1.29 to 2.59). Each year of age added 2.0% to the hazard (1.01 to 1.03). Black patients had 1.48 times the hazard of White patients (1.15 to 1.90), and patients in the Other group 0.69 times (0.49 to 0.99). Divorced or separated patients had 1.25 times the hazard of married patients (1.01 to 1.56); single and widowed patients did not differ significantly. Each additional examined node lowered the hazard (HR 0.97, 0.96 to 0.98) and each additional positive node raised it (HR 1.06, 1.04 to 1.09).
 - The reduced Cox model reached a C-index of 0.744 but violated proportional hazards (global Schoenfeld p = 0.00025, driven by estrogen and progesterone receptor status). Stratifying on those two variables satisfied the assumption (global p = 0.98) at a small cost in discrimination.
 
-The full written report, with the descriptive tables, every figure and the complete model output, is in this repository as `SEER-Report-noid.pdf` (18 pages).
+The full written report, with the descriptive tables, every figure and the complete model output, is in this repository as `SEER-Report.pdf` (18 pages).
 
 ## Tools used
 
@@ -77,13 +77,13 @@ The full written report, with the descriptive tables, every figure and the compl
 - `README.md`: this file.
 - `SEER-Analysis.R`: the full analysis script, 805 lines.
 - `project-brief.pdf`: a one-page summary of the project.
-- `SEER-Report-noid.pdf`: the full project report, 18 pages.
+- `SEER-Report.pdf`: the full project report, 18 pages.
 - `seer-banner.png`: the banner above.
 
 ## Notes
 
 - The dataset is not included, and the data use agreement applies to whoever downloads it. Do not commit the CSV to a repository.
-- Every figure quoted above comes from the full report, included in this repository as `SEER-Report-noid.pdf`.
+- Every figure quoted above comes from the full report, included in this repository as `SEER-Report.pdf`.
 
 ## Acknowledgements
 
